@@ -2,11 +2,11 @@
 
 Source code for my portfolio site: **[arash00009.github.io](https://arash00009.github.io)**
 
-A single-page site in plain HTML, CSS and JavaScript, hosted on GitHub Pages. No build step: `index.html` is the site, and the CVs live in `assets/`.
+A small site in plain HTML, CSS and JavaScript, hosted on GitHub Pages. No build step: `index.html` is the Swedish page, `en.html` the English one, `om.html` a longer presentation, and the CVs live in `assets/`.
 
 ## About me
 
-I graduated as a DevOps Engineer from Lernia Yrkeshögskola in June 2026. During my internship at Cloudist AB in Malmö I built a GitOps-based internal developer platform for observability on Kubernetes (FluxCD, Kustomize, Helm and the LGTM stack), and wrote my 63-page thesis about it.
+I graduated as a DevOps Engineer from Lernia Yrkeshögskola in June 2026. During my internship at Cloudist AB in Malmö I built a GitOps-based observability platform on Kubernetes (FluxCD, Kustomize, Helm and the LGTM stack), and wrote my 63-page thesis about it.
 
 Before IT I have a BA in sociology from Linnaeus University and almost three years as a career counsellor in Uppvidinge and Alvesta, so I'm used to explaining technical things to people who aren't engineers.
 
@@ -46,5 +46,4 @@ I'm looking for a junior DevOps, Platform or SRE role. I live in Skåne, move to
 
 - Email: arash_rahimi92@hotmail.com
 - LinkedIn: [linkedin.com/in/arash-rahimi92](https://www.linkedin.com/in/arash-rahimi92)
-- Phone: +46 70 091 62 69
 - Location: Skåne, Sweden (Alvesta from January 2027), ready to relocate
